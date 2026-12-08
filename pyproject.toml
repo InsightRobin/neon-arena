@@ -1,0 +1,20 @@
+[project]
+name = "neon-arena"
+version = "1.0.0"
+description = "Real-time online multiplayer arena shooter with an authoritative Python game server"
+readme = "README.md"
+authors = [{ name = "Robin Miah" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.110", "uvicorn[standard]>=0.29"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E731"]
