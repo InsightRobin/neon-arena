@@ -9,7 +9,7 @@
 ![Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-🎮 **Play it live:** _add your Render link here_
+🎮 **Play it live:** https://neon-arena-ksaa.onrender.com
 
 Jump into a neon arena with friends, or with AI bots if nobody's online, and battle in fast
 top-down rounds. Grab power-ups, chain kill streaks and be the first to 15 kills.
